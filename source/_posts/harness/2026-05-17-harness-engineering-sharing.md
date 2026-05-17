@@ -6,7 +6,6 @@ categories: Engineering
 tags: [Harness Engineering]
 math: true
 ---
-# Harness Engineering 原理与实践分享
 
 ## 什么是 Harness
 
